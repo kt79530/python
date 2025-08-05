@@ -1,0 +1,16 @@
+Python
+
+Vs code에서 Python 설치
+- C 드라이브에 폴더 생성
+- open folder > python > open file > intro.py 생성하면
+  하단에 install 메세지 뜸 
+
+* 파이썬 사이트에서 프로그램 다운받아서 설치 필수*
+
+Django 프로젝트 만들기
+1. 터미널에서 가상환경 만들기( c:\> python -m venv myworld )
+2. open 폴더로 myworld를 불러온다
+3. django 설치 - python -m pip install Django
+4. project 생성 - django-admin startproject my_tennis_club
+5. 생성한 프로젝트 폴더로 경로 변경후  프로젝트 실행 - python manage.py runserver
+6. 앱을 생성한다. - python manage.py startapp members
